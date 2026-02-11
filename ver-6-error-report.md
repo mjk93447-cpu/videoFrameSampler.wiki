@@ -2,6 +2,8 @@ ver 6 error report
 
 현재 발생하고 있는 문제는 window media player legacy 프로그램에서 영상이 잘 실행되는 것을 확인한 SDV_NG_01.avi 비디오파일 지정후 extract를 진행했을때 발생하는 에러와 관련된 것이다. SDV_NG_01.avi.파일은 다른 미디어플레이어 프로그램 예를들면 Movies & TV나 media player 프로그램에서 This file isn't playable. That might be because the file type is unsupported, the file extension is incorrect, or the file is corrupt. 0xc00d36c4 에러가 발생하면서 영상이 제생되지 않는 현상이 발견되었다. 
 
+본 프로그램의 GUI에서 발생하는 에러로그는 아래와 같다.
+
 Selected 1 file(s).
 Extraction started.
 [1] Processing SDV_NG_01.avi
@@ -34,3 +36,5 @@ Error opening input files: Invalid data found when processing input
 Recovery decoder failed: [in#0 @ 000001dc82b1f5c0] Error opening input: Invalid data found when processing input
 Error opening input file D:\Non_Documents\SDV_NG_01.avi.
 Error opening input files: Invalid data found when processing input
+
+문제를 해결하여 깃허브 커밋/푸시 액션 exe재배포까지 완료해라
